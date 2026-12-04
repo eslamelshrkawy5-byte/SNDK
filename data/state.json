@@ -4,7 +4,7 @@
   "candidate_signal": "WAIT",
   "confirmed_position": "SNXX",
   "last_alert_at": "2026-12-02T07:37:17.617231+00:00",
-  "last_data_timestamp": "2026-12-04T16:15:00+00:00",
+  "last_data_timestamp": "2026-12-04T23:15:00+00:00",
   "last_mandatory_1030": "2026-12-02",
   "last_mandatory_1115": null,
   "telegram_update_offset": 0
